@@ -1,0 +1,5 @@
+{
+  "name": "Stanch Event Manager",
+  "description": "A Frappe-inspired event management system for handling events, attendees, and ticket sales with CSV import and real-time reporting.",
+  "requestFramePermissions": []
+}
