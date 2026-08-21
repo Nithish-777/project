@@ -1,0 +1,26 @@
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.example.tfvars
+
+# Credentials / keys
+*.pem
+*.key
+credentials*
+id_rsa*
+*.pfx
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
