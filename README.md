@@ -10,6 +10,10 @@ An AI-powered cybersecurity dashboard for real-time network traffic analysis, an
 
 Production-grade LLM serving with vLLM on Azure AKS — Terraform-provisioned GPU nodes, the NVIDIA GPU Operator, and Qwen2.5-7B-Instruct-AWQ served through vLLM's OpenAI-compatible API.
 
+## [dev-rag-workspace](dev-rag-workspace)
+
+A local RAG (Retrieval-Augmented Generation) workspace — a FastAPI + LangChain + ChromaDB backend paired with a React + TypeScript frontend for uploading documents, chatting with them, and inspecting retrieval traces and latency.
+
 ## [stanch-event-manager](stanch-event-manager)
 
 An event management application.
