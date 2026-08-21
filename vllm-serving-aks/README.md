@@ -16,6 +16,10 @@ every engine flag can be justified against the GPU's measured limits.
 
 Full topology in **[docs/architecture.md](docs/architecture.md)**.
 
+## Output
+
+![vLLM output](docs/Image%20from%20Gboard%20Clipboard.jpg)
+
 ---
 
 ## What's actually being deployed
